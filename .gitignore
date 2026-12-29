@@ -1,0 +1,16 @@
+# AI chat log: private, stays on this computer
+AI_CHAT_LOG.md
+
+# Course material: kept locally, not versioned (copyright of the lecturer)
+*.pdf
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# Claude Code personal settings
+.claude/settings.local.json
+
+# macOS
+.DS_Store
